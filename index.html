@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💘 Quiz de Nuestro Amor 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Pantalla de Inicio -->
+  <div id="start-screen" class="screen">
+    <div class="start-container">
+      <div class="header-photo">
+        <img src="foto-nosotros.jpg" alt="Nuestra foto">
+      </div>
+      <h1>💕 Para el Amor de Mi Vida 💕</h1>
+      <div class="love-message">
+        <p>"Mi amor, cada momento contigo es especial...</p>
+        <p>Este juego fue creado con todo mi cariño para recordarnos</p>
+        <p>los bellos momentos que hemos compartido juntos.</p>
+        <p>Demuéstrame que conoces cada detalle de nuestro amor</p>
+        <p>y prepárate para una sorpresa al final. ¡Te amo! 💖"</p>
+      </div>
+      <button id="start-btn">Comenzar Nuestra Aventura 💘</button>
+    </div>
+  </div>
+
+  <!-- Pantalla del Quiz -->
+  <div id="quiz-screen" class="screen hidden">
+    <div class="quiz-container">
+      <h1>💞 Quiz de Nuestro Amor 💞</h1>
+      <p class="intro">Demuestra cuánto me conoces, mi vida 💋</p>
+
+      <div id="quiz">
+        <h2 id="question">Pregunta aparecerá aquí</h2>
+        <div id="answers">
+          <!-- Opciones generadas con JS -->
+        </div>
+        <button id="next-btn" class="hidden">Siguiente 💌</button>
+      </div>
+
+      <div id="result" class="hidden">
+        <div class="result-photo">
+          <img src="foto-nosotros.jpg" alt="Nuestra foto">
+        </div>
+        <h2>¡Terminaste el Quiz! 🎉</h2>
+        <p id="score"></p>
+        <p class="message"></p>
+        <button id="restart-btn">Jugar otra vez 💖</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="background-music" loop>
+    <source src="musica-romantica.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
